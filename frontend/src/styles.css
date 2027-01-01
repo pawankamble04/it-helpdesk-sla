@@ -1,0 +1,14 @@
+:root { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: #17202a; background: #f4f7f8; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.shell { max-width: 1200px; margin: 0 auto; padding: 30px 28px 70px; }
+.topbar, .section-heading, .hero, .stats { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.topbar { margin-bottom: 44px; } h1, h2, h3, p { margin: 0; } h1 { font-size: 28px; letter-spacing: -1px; } h2 { font-size: 42px; line-height: 1.08; letter-spacing: -1.7px; margin: 9px 0 12px; } h3 { font-size: 21px; }
+.eyebrow { color: #73808a; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; }
+.primary { background: #176b63; color: white; border: 0; border-radius: 9px; padding: 13px 19px; font-weight: 700; cursor: pointer; }
+.hero { background: #dff2ec; padding: 34px; border-radius: 18px; margin-bottom: 24px; } .hero > div:first-child { max-width: 510px; } .hero p:not(.eyebrow) { color: #4b6a67; line-height: 1.6; }
+.stats { gap: 28px; } .stats div { min-width: 115px; } .stats strong, .stats span { display: block; } .stats strong { font-size: 30px; } .stats span { color: #58726f; font-size: 12px; margin-top: 3px; }
+.card { background: white; border: 1px solid #e6ebed; border-radius: 16px; padding: 25px; box-shadow: 0 12px 30px rgba(33, 51, 56, .04); } .section-heading { margin-bottom: 22px; } .section-heading p { color: #77838b; margin-top: 4px; font-size: 14px; } input { width: 220px; border: 1px solid #dce3e5; border-radius: 8px; padding: 11px 13px; outline-color: #176b63; }
+.table-wrap { overflow-x: auto; } table { border-collapse: collapse; width: 100%; min-width: 760px; } th, td { text-align: left; padding: 15px 12px; border-top: 1px solid #edf0f1; font-size: 13px; } th { color: #77838b; font-size: 11px; text-transform: uppercase; letter-spacing: .8px; } .pill { border-radius: 20px; padding: 5px 9px; font-size: 11px; font-weight: 800; background: #eef1f2; } .high, .critical { color: #a63c32; background: #fae9e5; } .medium { color: #9b6b12; background: #fff4d8; } .low { color: #267260; background: #e4f4ed; }
+.empty { color: #77838b; padding: 42px 10px; text-align: center; } .error { color: #a63c32; }
+@media (max-width: 760px) { .shell { padding: 20px 15px 50px; } .hero { display: block; } .stats { margin-top: 30px; justify-content: flex-start; flex-wrap: wrap; } h2 { font-size: 34px; } .section-heading { align-items: flex-start; flex-direction: column; } input { width: 100%; } }

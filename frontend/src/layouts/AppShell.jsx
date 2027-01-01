@@ -1,0 +1,7 @@
+import { NavLink, Outlet } from 'react-router-dom'
+
+const nav = [{ to: '/', label: 'Overview' }, { to: '/tickets/new', label: 'New ticket' }]
+
+export default function AppShell() {
+  return <div className="min-h-screen bg-mist text-ink"><aside className="fixed inset-y-0 hidden w-64 border-r border-slate-200 bg-white lg:block"><div className="flex h-full flex-col px-5 py-6"><div className="mb-10"><p className="eyebrow">Operations console</p><h1 className="mt-2 text-xl font-bold">Helpdesk SLA</h1></div><nav className="space-y-1">{nav.map((item) => <NavLink key={item.to} className={({ isActive }) => `block rounded-lg px-3 py-2.5 text-sm font-semibold ${isActive ? 'bg-brand-50 text-brand-800' : 'text-slate-600 hover:bg-slate-50'}`} end={item.to === '/'} to={item.to}>{item.label}</NavLink>)}</nav><div className="mt-auto rounded-xl bg-slate-50 p-4 text-xs leading-5 text-slate-500">Connected to the ticket APIs exposed by the Spring Boot backend.</div></div></aside><div className="lg:pl-64"><header className="border-b border-slate-200 bg-white"><div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8"><div><p className="text-xs font-bold uppercase tracking-[0.18em] text-slate-400">IT support</p><p className="font-semibold text-slate-800">Ticket operations</p></div><span className="rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700">Authentication unavailable in backend</span></div></header><main className="mx-auto max-w-7xl px-5 py-8 sm:px-8"><Outlet /></main></div></div>
+}
